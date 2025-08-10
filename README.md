@@ -6,13 +6,13 @@
 
 ---
 
-## 📜 Descripción
+## Descripción
 
 Este proyecto consiste en un juego de preguntas tipo TRIVIAL, desarrollado para la asignatura de Algoritmos y Estructura de Datos. El juego permite que hasta 4 jugadores compitan respondiendo preguntas de distintas categorías mientras avanzan en un tablero.
 
 ---
 
-## 🎯 Funcionalidades principales
+## Funcionalidades principales
 
 - Estructura personalizada para cada jugador que registra:
   - Número de preguntas correctas por categoría.
@@ -27,7 +27,7 @@ Este proyecto consiste en un juego de preguntas tipo TRIVIAL, desarrollado para 
 
 ---
 
-## 📚 Desarrollo
+## Desarrollo
 
 - **390 líneas de código**  
 - **13 funciones**  
@@ -39,7 +39,7 @@ Este proyecto consiste en un juego de preguntas tipo TRIVIAL, desarrollado para 
 
 ---
 
-## 🧩 Estructuras clave
+## Estructuras clave
 
 ### Lista Circular Enlazada  
 Gestiona el turno de los jugadores, representando cada nodo un jugador con su información y estadísticas. Permite avanzar de manera cíclica en el orden de juego.
@@ -49,7 +49,7 @@ Contiene atributos para el nombre, posición en el tablero, preguntas respondida
 
 ---
 
-## 🎮 Dinámica del juego
+## Dinámica del juego
 
 1. Se solicita el número de jugadores (máximo 4) y el nombre de cada uno.  
 2. Los jugadores comienzan en la posición inicial del tablero.  
@@ -61,7 +61,7 @@ Contiene atributos para el nombre, posición en el tablero, preguntas respondida
 
 ---
 
-## 📊 Estadísticas finales
+## Estadísticas finales
 
 Al concluir la partida se muestran para cada jugador:
 
@@ -71,7 +71,7 @@ Al concluir la partida se muestran para cada jugador:
 
 ---
 
-## 🚀 Ejecución
+## Ejecución
 
 Para jugar, clona este repositorio y ejecuta el archivo principal:
 
